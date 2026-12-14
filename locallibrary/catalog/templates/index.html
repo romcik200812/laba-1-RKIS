@@ -1,0 +1,10 @@
+{% extends "base_generic.html" %}
+{% block content %}
+    <h2>Добро пожаловать!</h2>
+    <p>В базе данных <strong>{{ num_books }}</strong> книг и <strong>{{ num_instances }}</strong> экземпляров.</p>
+    <p>Доступно для чтения: <strong>{{ num_instances_available }}</strong></p>
+    <p>Авторов в каталоге: <strong>{{ num_authors }}</strong></p>
+    <ul>
+        <li><a href="{% url 'books' %}">Список всех книг</a></li>
+    </ul>
+{% endblock %}
